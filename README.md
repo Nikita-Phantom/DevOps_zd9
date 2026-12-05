@@ -25,7 +25,8 @@
 
 Модификация flask
 
-<img width="953" height="469" alt="image" src="https://github.com/user-attachments/assets/724def8a-02fd-4df4-8bec-2be93a998305" />
+<img width="879" height="409" alt="image" src="https://github.com/user-attachments/assets/d731137a-c637-4a4d-b44e-22afb11199f3" />
+
 
 
 Делаем образы контейнеров и делаем их доступными в кластере кубера
@@ -79,11 +80,22 @@
 
 ### 8. Обновляем веб-сервисы на новую версию
 
+Обновляем приложение
+
+<img width="1013" height="430" alt="image" src="https://github.com/user-attachments/assets/b5ad6b54-78cf-4a62-aa9d-bbd4b216daee" />
 
 
+Обновляем поды пересобирая образы
+
+<img width="1069" height="795" alt="image" src="https://github.com/user-attachments/assets/f966441a-3975-49b4-9c7b-10e2042f7fe1" />
 
 
+Пересоздали реплики подов на новую версию
 
+<img width="950" height="965" alt="image" src="https://github.com/user-attachments/assets/b3c151f5-2283-43b5-aec7-a77d3fa69567" />
+
+
+<img width="862" height="159" alt="image" src="https://github.com/user-attachments/assets/135c6a49-bfc3-4e5c-983a-d0e906c5eddd" />
 
 
 
