@@ -23,30 +23,61 @@
 ### 3. Собираем образы будущих контейнеров и прокидываем их внутрь миникуба
 
 
+Модификация flask
+
+<img width="953" height="469" alt="image" src="https://github.com/user-attachments/assets/724def8a-02fd-4df4-8bec-2be93a998305" />
+
+
+Делаем образы контейнеров и делаем их доступными в кластере кубера
+
+<img width="1273" height="1374" alt="image" src="https://github.com/user-attachments/assets/c39abb6c-5b54-403c-8863-49cdefe28811" />
+
+
+Загружаем готовый образ редиса внутрь кластера и проверяем доступность образов
+
+<img width="910" height="245" alt="image" src="https://github.com/user-attachments/assets/a040df75-67e4-41ff-9fc6-348b064be9ae" />
 
 
 
+### 4,5,6,7. Создаем манифесты
+
+манифест для flask
+
+<img width="832" height="496" alt="image" src="https://github.com/user-attachments/assets/972391c5-7026-4804-a98d-1b5f9aaad254" />
+
+
+манифест для flask-service UPD: удалил externalIPs, так как она конфликтовала с туннелем.
+
+<img width="848" height="301" alt="image" src="https://github.com/user-attachments/assets/316a8ec7-77e8-4bab-9e33-3ae8a71f840c" />
+
+
+манифест для redis
+
+<img width="825" height="418" alt="image" src="https://github.com/user-attachments/assets/706c726f-5192-451c-9680-584ff4362f99" />
+
+
+манифест для redis-service
+
+<img width="864" height="319" alt="image" src="https://github.com/user-attachments/assets/009aa84e-5000-4595-8357-f92ac6b9aedd" />
+
+
+Применяем манифесты k8s и смотрим статусы
+
+<img width="726" height="334" alt="image" src="https://github.com/user-attachments/assets/6c0f6e9b-d594-431c-95c1-cbb623f9cbbb" />
+
+
+Пробрасываем порт 8000
+
+<img width="1155" height="209" alt="image" src="https://github.com/user-attachments/assets/f5127332-5f53-447f-bbbc-45ec3d248e7d" />
+
+
+в отдельном терминале запускаем туннель
+
+<img width="1096" height="676" alt="image" src="https://github.com/user-attachments/assets/980b8cec-1314-42f8-8c46-863c9c1d4ac7" />
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### 8. Обновляем веб-сервисы на новую версию
 
 
 
