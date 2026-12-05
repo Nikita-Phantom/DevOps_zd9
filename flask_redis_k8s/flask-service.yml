@@ -12,5 +12,3 @@ spec:
   ports:
   - port: 8000
     targetPort: 5000
-  externalIPs:
-  - 10.0.2.15
