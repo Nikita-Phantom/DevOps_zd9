@@ -17,10 +17,7 @@ def get_hit_count():
             retries -= 1
             time.sleep(0.5)
 
-
-    return int(cache.get('hits') or 0)
-
 @app.route('/')
 def hello():
     count = get_hit_count()
-    return 'Hello World! I have been seen {} times. My name is: {}'.format(count, socket.gethostname())
+    return 'Hello World! VERSION 5 !!!! I have been seen {} times. My name is: {}'.format(count, socket.gethostname())
